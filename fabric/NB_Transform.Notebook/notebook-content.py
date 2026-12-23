@@ -22,3 +22,15 @@ print("edited in GitHub")
 # META   "language": "python",
 # META   "language_group": "synapse_pyspark"
 # META }
+
+# CELL ********************
+
+# clean step: keep only valid rows
+df_clean = df.filter(df.id.isNotNull())
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
